@@ -43,6 +43,7 @@ Right now, my goal is to gain real-world experience in the tech industry. I want
 
 ## 📫 Connect With Me
 
+- LinkedIn: https://www.linkedin.com/in/nuyra-swanson-301621322/
 - GitHub: https://github.com/NuyraSwanson
 - Email: 221290524@mycput.ac.za
 
