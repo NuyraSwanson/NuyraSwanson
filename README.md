@@ -1,50 +1,126 @@
-# Hi 👋 I'm Nuyra
+# Hi 👋 I'm Nuyra Swanson
 
-I'm currently studying ICT Application Development at CPUT, and I’m on a journey to become a skilled software developer. I enjoy building applications that solve real problems and help people interact with technology in a more efficient way.
+I'm a final-year **ICT Application Development student at Cape Peninsula University of Technology (CPUT)** with a focus on building practical software solutions using **Java, Spring Boot, SQL, and web technologies**.
 
-What I like most about development is the process of taking an idea and turning it into something functional. Whether it's designing a system, structuring code using object-oriented principles, or connecting a database to an application, I enjoy figuring out how everything fits together.
+I enjoy transforming ideas into functional applications by designing systems, writing structured code, working with databases, and creating solutions that improve how people interact with technology.
 
----
-
-## 💡 What I’ve Been Working On
-
-Lately, I’ve been focusing on Java and database-driven applications. I’ve built projects like:
-
-- A student accommodation system that allows users to register, log in, and apply for housing  
-- A student enrollment system using a client-server approach  
-- An employee management system that applies inheritance and polymorphism  
-- A quiz application designed using interfaces for flexibility  
-
-Each project has helped me improve how I think about structure, scalability, and problem-solving.
+Through academic and personal projects, I have gained experience in **object-oriented programming, backend development, database integration, REST APIs, and responsive web development**.
 
 ---
 
-## 🧠 How I Approach Coding
+## 🛠️ Tech Stack
 
-I like to break problems down into smaller parts and solve them step by step. I focus on writing clean, structured code and making sure my applications are functional and easy to understand.
+### Languages
+- Java
+- JavaScript
+- HTML
+- CSS
+- SQL
 
-I’m also constantly learning, whether it’s improving my understanding of OOP, working with databases, or exploring better ways to build and design systems.
+### Frameworks & Tools
+- Spring Boot
+- REST APIs
+- JPA / Hibernate
+- MySQL
+- Git & GitHub
+- IntelliJ IDEA
+- VS Code
+- NetBeans
+- SQL Workbench
+
+### Concepts
+- Object-Oriented Programming (OOP)
+- Database Design
+- Software Development Life Cycle (SDLC)
+- Agile Development
+- System Design
+- Application Development
 
 ---
 
-## 🎯 Where I'm Headed
+## 💡 Featured Projects
 
-Right now, my goal is to gain real-world experience in the tech industry. I want to work in an environment where I can grow as a developer, learn from others, and contribute to meaningful projects.
+### 🏢 BB&S Building Services Website
+Responsive business website developed for a construction company.
+
+**Highlights:**
+- Developed a professional website based on client requirements.
+- Created responsive layouts for different screen sizes.
+- Integrated contact functionality using EmailJS.
+
+**Technologies:**
+`HTML` `CSS` `JavaScript` `EmailJS`
 
 ---
 
-## 📌 A Little More About Me
+### 📊 IoT Attendance Management System
+Attendance management system developed to display attendance data collected from an IoT-based device.
 
-- I enjoy working both independently and in a team  
-- I like solving challenges and improving my problem-solving skills  
-- I’m always looking for ways to grow and learn new technologies  
+**Highlights:**
+- Developed backend functionality using Spring Boot.
+- Created REST API endpoints for attendance data.
+- Built a dashboard to display attendance records.
+- Integrated database functionality.
+
+**Technologies:**
+`Java` `Spring Boot` `REST API` `JavaScript` `SQL`
 
 ---
 
-## 📫 Connect With Me
+### 📋 FlowDesk
+Workflow management platform focused on improving business organisation through digital processes.
 
-- LinkedIn: https://www.linkedin.com/in/nuyra-swanson-301621322/
-- GitHub: https://github.com/NuyraSwanson
-- Email: 221290524@mycput.ac.za
+**Highlights:**
+- Designed user flows, requirements, and application structure.
+- Created UI/UX designs for the platform.
+- Applied Agile development principles during planning.
 
+**Technologies:**
+`HTML` `CSS` `JavaScript` `UI/UX Design`
 
+---
+
+### 🎓 Java Application Projects
+A collection of Java applications developed to strengthen programming and software design skills.
+
+Projects include:
+- Student accommodation management system
+- Student enrollment system using client-server architecture
+- Employee management system using inheritance and polymorphism
+- Quiz application using interfaces
+
+**Technologies:**
+`Java` `OOP` `SQL`
+
+---
+
+## 🧠 Development Approach
+
+I enjoy breaking complex problems into smaller components and building solutions step by step.
+
+My focus is on:
+- Writing clean and structured code
+- Creating maintainable applications
+- Understanding how different system components work together
+- Continuously improving my technical skills
+
+---
+
+## 🎯 Currently Learning
+
+I am currently expanding my knowledge in:
+- Backend development with Spring Boot
+- REST API development
+- Database-driven applications
+- Software architecture and design principles
+- Building scalable applications
+
+---
+
+## 🤝 Let's Connect
+
+I enjoy collaborating on software projects, learning from other developers, and contributing to meaningful solutions.
+
+📌 LinkedIn: [linkedin.com/in/nuyra-swanson](https://www.linkedin.com/in/nuyra-swanson-301621322/)
+
+📌 GitHub: [github.com/NuyraSwanson](https://github.com/NuyraSwanson)
